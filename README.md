@@ -37,7 +37,8 @@
 
 5.Check the movement of the platform for smoothness and proper alignment.
 
-<img width="307" height="470" alt="Screenshot 2026-12-06 111602" src="https://github.com/user-attachments/assets/21e185e6-8c34-45a0-b5ca-3fe5af0b3389" /><img width="505" height="368" alt="Screenshot 2026-12-06 110801" src="https://github.com/user-attachments/assets/6403b61c-4ad0-492c-8c26-1784622e2857" /><img width="480" height="742" alt="Screenshot 2026-12-06 110836" src="https://github.com/user-attachments/assets/4cb3b847-ae0f-43b4-a1e1-c600099584ba" /><img width="482" height="360" alt="Screenshot 2026-12-06 110857" src="https://github.com/user-attachments/assets/9ac01246-11ad-4b88-bb8d-ca705d26c056" />
+<img width="307" height="470" alt="Screenshot 2026-12-06 111602" src="https://github.com/user-attachments/assets/21e185e6-8c34-45a0-b5ca-3fe5af0b3389" />
+<img width="505" height="368" alt="Screenshot 2026-12-06 110801" src="https://github.com/user-attachments/assets/6403b61c-4ad0-492c-8c26-1784622e2857" /><img width="480" height="742" alt="Screenshot 2026-12-06 110836" src="https://github.com/user-attachments/assets/4cb3b847-ae0f-43b4-a1e1-c600099584ba" /><img width="482" height="360" alt="Screenshot 2026-12-06 110857" src="https://github.com/user-attachments/assets/9ac01246-11ad-4b88-bb8d-ca705d26c056" />
 
 
 
