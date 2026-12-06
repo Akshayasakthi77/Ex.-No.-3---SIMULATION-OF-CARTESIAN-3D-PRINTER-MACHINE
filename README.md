@@ -37,9 +37,7 @@
 
 5.Check the movement of the platform for smoothness and proper alignment.
 
-<img width="307" height="470" alt="Screenshot 2026-12-06 111602" src="https://github.com/user-attachments/assets/21e185e6-8c34-45a0-b5ca-3fe5af0b3389" />
-<img width="505" height="368" alt="Screenshot 2026-12-06 110801" src="https://github.com/user-attachments/assets/6403b61c-4ad0-492c-8c26-1784622e2857" /><img width="480" height="742" alt="Screenshot 2026-12-06 110836" src="https://github.com/user-attachments/assets/4cb3b847-ae0f-43b4-a1e1-c600099584ba" /><img width="482" height="360" alt="Screenshot 2026-12-06 110857" src="https://github.com/user-attachments/assets/9ac01246-11ad-4b88-bb8d-ca705d26c056" />
-
+<img width="735" height="897" alt="Screenshot 2026-12-06 113619" src="https://github.com/user-attachments/assets/8a82cd6c-8f99-46e9-9a9f-c98651211d42" />
 
 
 
@@ -56,6 +54,9 @@
 
 5.Check the vertical movement of the assembly and ensure proper alignment.
 
+<img width="768" height="640" alt="Screenshot 2026-12-06 113748" src="https://github.com/user-attachments/assets/2b4e7e64-281d-471d-ba9a-7f16dd220b9a" />
+
+
 ## For Complete-Axis Assembly
 
 1.Assemble the X, Y, and Z axes together to form the Cartesian 3D printer structure.
@@ -68,12 +69,16 @@
 
 5.Perform a trial movement of the printer along the X, Y, and Z directions to verify proper functioning.
 
+<img width="656" height="920" alt="Screenshot 2026-12-06 122621" src="https://github.com/user-attachments/assets/5ec64929-ce25-457a-9c34-792d8aefe51e" />
+
 
 ## OUTPUT
 
+<img width="1395" height="871" alt="Screenshot 2026-12-06 111322" src="https://github.com/user-attachments/assets/242b3e7a-bdce-4850-a03a-c5f8e720ad7f" />
 
-### Name: 
-### Register Number:
+
+### Name: Akshaya.S
+### Register Number:26018325
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
