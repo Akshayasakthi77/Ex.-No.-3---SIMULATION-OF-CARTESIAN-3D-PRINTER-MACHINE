@@ -11,54 +11,59 @@
 
 ## PROCEDURE:
 ### For X-Axis Assembly
-###   1.	Select X-Axis Assembly from the visible list.
-###   2.	All the parts related to X-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+
+1.Take the required frame, guide rods, and supporting components for the X-axis assembly.
+
+2.Fix the linear guide rods firmly to the supporting frame.
+
+3.Mount the stepper motor and connect it to the belt or drive mechanism.
+
+4.Attach the moving carriage to the guide rods and check its smooth movement.
+
+5.Ensure proper alignment and secure all screws and fasteners.
+
+<img width="411" height="627" alt="WhatsApp Image 2026-12-06 at 11 30 49 AM" src="https://github.com/user-attachments/assets/9a7a7973-9ac1-4089-bc2a-47993a5e556a" /> <img width="527" height="753" alt="Screenshot 2026-12-06 110635" src="https://github.com/user-attachments/assets/ac47cffc-5374-495a-8445-56dbb9c2e759" />
+
 
 ## For Y-Axis Assembly
-###   1.	Select Y-Axis Assembly from the visible list.
-###   2.	All the parts related to Y-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+
+1.Arrange the base frame and supporting rods for the Y-axis assembly.
+
+2.Fix the guide rods parallel to each other on the base frame.
+
+3.Mount the stepper motor and connect the belt drive mechanism.
+
+4.Attach the moving platform or bed to the Y-axis carriage.
+
+5.Check the movement of the platform for smoothness and proper alignment.
 
 ## For Z-Axis Assembly
-###   1.	Select Z-Axis Assembly from the visible list.
-###   2.	All the parts related to Z-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+
+1.Arrange the vertical guide rods and supporting frame for the Z-axis.
+
+2.Fix the guide rods vertically to the printer frame.
+
+3.Mount the stepper motor and connect it to the lead screw mechanism.
+
+4.Attach the X-axis assembly to the Z-axis moving arrangement.
+
+5.Check the vertical movement of the assembly and ensure proper alignment.
 
 ## For Complete-Axis Assembly
-###   1.	Select Complete-Axis Assembly from the visible list.
-###   2.	All the parts related to Complete-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Playing with Axes
-###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
-###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
-###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
+1.Assemble the X, Y, and Z axes together to form the Cartesian 3D printer structure.
+
+2.Mount the extruder and hot end assembly on the required moving carriage.
+
+3.Connect all stepper motors, limit switches, and other electrical components to the controller.
+
+4.Check the mechanical alignment and movement of all three axes.
+
+5.Perform a trial movement of the printer along the X, Y, and Z directions to verify proper functioning.
+
 
 ## OUTPUT
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/cf47ce68-c7b4-4cbc-b57f-ccd68b7bcbb7)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/803397cb-5685-4bc2-82c2-6b1d1e3a2eec)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
-
-## Output:
 
 ### Name: 
 ### Register Number:
